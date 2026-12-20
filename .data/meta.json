@@ -1,25 +1,45 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-20T02:48:03.582Z",
-  "updatedAtMs": 1797734883582,
+  "schemaVersion": 3,
+  "updatedAt": "2026-12-20T03:48:45.915Z",
+  "updatedAtMs": 1797738525915,
   "deviceId": "device_1784780027422_vf9szdktm",
   "provider": "github",
   "domains": [
     "records",
-    "settings"
+    "settings",
+    "conversations"
   ],
   "lastUploadedDomains": [
-    "settings"
+    "conversations"
   ],
+  "domainStates": {
+    "settings": {
+      "updatedAtMs": 1797734883582,
+      "updatedAt": "2026-12-20T02:48:03.582Z",
+      "deviceId": "device_1784780027422_vf9szdktm"
+    },
+    "conversations": {
+      "updatedAt": "2026-12-20T03:48:45.915Z",
+      "updatedAtMs": 1797738525915,
+      "deviceId": "device_1784780027422_vf9szdktm"
+    }
+  },
   "files": {
     "records": [
       ".data/tags.json",
-      ".data/marks.json"
+      ".data/marks.json",
+      ".data/canvases/index.json",
+      ".data/canvases/items"
     ],
     "settings": [
-      ".data/settings.json"
+      ".data/settings.json",
+      ".data/memories.json"
+    ],
+    "conversations": [
+      ".data/conversations/index.json",
+      ".data/conversations"
     ],
     "meta": ".data/meta.json"
   },
-  "appVersion": "0.32.1"
+  "appVersion": "0.41.0"
 }
